@@ -1,0 +1,7 @@
+/* src/styles/tailwind.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Project theme variables (overrides) */
+@import './theme.css';
